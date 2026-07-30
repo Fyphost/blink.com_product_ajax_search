@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Study Essentials | Blink - Class 11 & 12 Study Materials , best unic stationarys in bugget price for students</title>
+
+    <meta name="description" content="Explore study essentials, recommended books, stationarys, and learning resources for WBCHSE Class 11 & 12, JEE, NEET, and WBJEE students on Blink.">
+    <link rel="canonical" href="https://kunalpore35-gif.github.io/Blink-studynotes/study-essentials.html">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Essentials - Blink</title>
+    <meta name="description" content="Find the best study products recommended for Class 11 & 12 students. Books, calculators, notebooks, pens and more.">
+    <link rel="canonical" href="https://blink-studynotes.pages.dev/study-essentials.html">
+    <meta property="og:title" content="Study Essentials - Blink">
+    <meta property="og:description" content="Find the best study products recommended for students.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kunalpore35-gif.github.io/Blink-studynotes/study-essentials.html">
+    <meta property="og:image" content="https://kunalpore35-gif.github.io/Blink-studynotes/favicon.png">
+    <link rel="icon" type="image/png" href="favicon.png?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* ===== Study Essentials Inline CSS (Guaranteed to work) ===== */
+        .se-search-wrap {
+            max-width: 600px;
+            margin: 0 auto 25px;
+            position: relative;
+        }
+        .se-search-wrap > i.fa-search {
+            position: absolute;
+            left: 20px;
+            top: 27px;
+            transform: translateY(-50%);
+            color: #00f0ff;
+            font-size: 1rem;
+            pointer-events: none;
+            z-index: 2;
+        }
+        .se-search-input {
+            width: 100%;
+            padding: 14px 20px 14px 50px;
+            border: 2px solid rgba(0, 240, 255, 0.25);
+            border-radius: 50px;
+            background: rgba(10, 15, 30, 0.8);
+            color: #e0e0e0;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            outline: none;
+        }
+        .se-search-input::placeholder { color: #666; font-weight: 500; }
+        .se-search-input:focus {
+            border-color: #00f0ff;
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.2);
+        }
+
+        /* ===== AJAX search recommendations dropdown ===== */
+        .se-suggestions {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 0;
+            right: 0;
+            background: rgba(8, 12, 26, 0.98);
+            border: 1px solid rgba(0, 240, 255, 0.28);
+            border-radius: 16px;
+            overflow: hidden;
+            z-index: 60;
+            max-height: 380px;
+            overflow-y: auto;
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+            display: none;
+            backdrop-filter: blur(6px);
+        }
+        .se-suggestions.show { display: block; }
+        .se-suggestion {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 14px;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(0, 240, 255, 0.07);
+            transition: background 0.2s;
+        }
+        .se-suggestion:last-child { border-bottom: none; }
+        .se-suggestion:hover,
+        .se-suggestion.active { background: rgba(0, 240, 255, 0.09); }
+        .se-suggestion img,
+        .se-suggestion .se-sug-ph {
+            width: 44px;
+            height: 54px;
+            object-fit: contain;
+            border-radius: 6px;
+            background: #050508;
+            flex-shrink: 0;
+        }
+        .se-suggestion .se-sug-ph {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(0, 240, 255, 0.25);
+            font-size: 1.2rem;
+        }
+        .se-sug-info { flex: 1; min-width: 0; }
+        .se-sug-name {
+            color: #e6e6e6;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .se-sug-name mark {
+            background: rgba(0, 240, 255, 0.22);
+            color: #00f0ff;
+            padding: 0 2px;
+            border-radius: 3px;
+        }
+        .se-sug-sub {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 2px;
+        }
+        .se-sug-price {
+            color: #39ff14;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.78rem;
+        }
+        .se-sug-cat {
+            color: #00f0ff;
+            font-size: 0.66rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(0, 240, 255, 0.25);
+            padding: 1px 7px;
+            border-radius: 20px;
+        }
+        .se-sug-empty {
+            padding: 18px;
+            text-align: center;
+            color: #888;
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        .se-categories {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+        .se-pill {
+            padding: 8px 20px;
+            border-radius: 50px;
+            border: 1px solid rgba(0, 240, 255, 0.2);
+            background: rgba(10, 15, 30, 0.8);
+            color: #a0a0a0;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .se-pill:hover {
+            border-color: #00f0ff;
+            color: #00f0ff;
+        }
+        .se-pill.active {
+            background: linear-gradient(135deg, #00f0ff, #bf00ff);
+            color: #000;
+            border-color: transparent;
+            font-weight: 700;
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+        }
+
+        /* ===== Region (IP based) notice ===== */
+        .se-region-note {
+            text-align: center;
+            margin: 0 auto 25px;
+            max-width: 600px;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            font-size: 0.92rem;
+            color: #00f0ff;
+            background: rgba(0, 240, 255, 0.06);
+            border: 1px solid rgba(0, 240, 255, 0.18);
+            border-radius: 12px;
+            padding: 9px 16px;
+            display: none;
+        }
+        .se-region-note.show { display: block; }
+
+        .se-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+        @media (min-width: 768px) {
+            .se-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        }
+        @media (min-width: 1024px) {
+            .se-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        .se-card {
+            background: rgba(10, 15, 30, 0.8);
+            border: 1px solid rgba(0, 240, 255, 0.1);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.35s;
+            display: flex;
+            flex-direction: column;
+        }
+        .se-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(0, 240, 255, 0.3);
+            box-shadow: 0 15px 35px rgba(0, 240, 255, 0.08);
+        }
+        .se-img-box {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            background: #050508;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+       .se-img-box img {
+           width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.4s;
+        }
+        .se-card:hover .se-img-box img { transform: scale(1.05); }
+        .se-img-placeholder {
+            color: rgba(0, 240, 255, 0.15);
+            font-size: 2.5rem;
+        }
+        .se-info {
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        .se-name {
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: #e0e0e0;
+            line-height: 1.3;
+            margin-bottom: 5px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .se-price {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #39ff14;
+            margin-bottom: 4px;
+        }
+        .se-rating {
+            margin-bottom: 8px;
+            font-size: 0.8rem;
+        }
+        .se-rating .fa-star,
+        .se-rating .fa-star-half-alt {
+            color: #ffd700;
+        }
+        .se-rating span {
+            color: #aaa;
+            margin-left: 5px;
+            font-weight: 600;
+        }
+        .se-desc {
+            font-size: 0.78rem;
+            color: #888;
+            line-height: 1.4;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+        }
+        .se-buy-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #ff9900, #ff6b00);
+            color: #000;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 0.75rem;
+            text-decoration: none;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .se-buy-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 107, 0, 0.35);
+        }
+        .se-no-results {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 50px 20px;
+            color: #888;
+            font-size: 1.1rem;
+        }
+        .se-no-results i { font-size: 2.5rem; color: rgba(0, 240, 255, 0.2); margin-bottom: 12px; display: block; }
+        .se-loading {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 50px;
+            color: #00f0ff;
+            font-size: 1.1rem;
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Study Essentials",
+      "url": "https://kunalpore35-gif.github.io/Blink-studynotes/study-essentials.html",
+      "description": "Find the best study products recommended for Class 11 & 12 students."
+    }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P3WG1SBTXR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-P3WG1SBTXR');
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+<script>eruda.init();</script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1436969021944505"
+     crossorigin="anonymous"></script>
+    
+</head>
+
+    <body data-page="study-essentials">
+    <h1>Study Essentials</h1>
+    <div class="bg-animation"></div>
+    <div class="grid-overlay"></div>
+    <div class="floating-particles" id="particles"></div>
+
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-msg">Download started!</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">BLINK</a>
+        <ul class="nav-links">
+            <li><a href="index.html" data-page="index.html">Home</a></li>
+            <li><a href="class11.html" data-page="class11.html">Class 11</a></li>
+            <li><a href="class12.html" data-page="class12.html">Class 12</a></li>
+            <li><a href="study-essentials.html" data-page="study-essentials.html">Study Essentials</a></li>
+            <li><a href="about.html" data-page="about.html">About</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Back Bar -->
+    <div class="top-back-bar">
+        <a class="top-back-btn" href="index.html">
+            <i class="fas fa-arrow-left"></i> Back
+        </a>
+        <div class="breadcrumb-path">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span class="current">Study Essentials</span>
+        </div>
+    </div>
+
+    <!-- STUDY ESSENTIALS -->
+    <section class="section page-content">
+        <h1 class="sr-only">Study Essentials - Recommended Products for Students</h1>
+
+        <div class="section-title">
+            <i class="fas fa-shopping-bag"></i> Study Essentials
+        </div>
+
+        <p style="text-align:center;color:#a0a0a0;font-size:1.15rem;margin-bottom:30px;max-width:600px;margin-left:auto;margin-right:auto;">
+            Find the best study products recommended for students.
+        </p>
+
+        <!-- Search -->
+        <div class="se-search-wrap">
+            <i class="fas fa-search"></i>
+            <input type="text" id="se-search" class="se-search-input" placeholder="Search books, calculators, notebooks, pens..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="se-suggestions" aria-autocomplete="list">
+            <!-- AJAX search recommendations (image + name) -->
+            <div class="se-suggestions" id="se-suggestions" role="listbox"></div>
+        </div>
+
+        <!-- Categories -->
+        <div class="se-categories">
+            <button class="se-pill active" data-cat="all">All</button>
+            <button class="se-pill" data-cat="books">Books</button>
+            <button class="se-pill" data-cat="calculators">Calculators</button>
+            <button class="se-pill" data-cat="stationery">Stationery</button>
+        </div>
+
+        <!-- IP-based region notice -->
+        <div class="se-region-note" id="se-region-note"></div>
+
+        <!-- Product Grid -->
+        <div class="se-grid" id="se-grid">
+            <div class="se-loading"><i class="fas fa-spinner fa-spin"></i> Loading products...</div>
+        </div>
+<div class="page-description">
+    <div class="info-box">
+
+        <h3>📚 About Study Essentials</h3>
+
+        <p>
+            Study Essentials is a collection of useful and affordable study products specially selected for students. Here you can find unique study materials, stationery items, books, calculators, and other learning tools that can support your daily study routine.
+        </p>
+
+        <p>
+            Our aim is to help students discover quality study essentials at budget-friendly prices and choose the right tools for better learning, organization, and exam preparation.
+        </p>
+
+        <p>
+            We recommend some products through Amazon affiliate links to help students easily explore and purchase useful study items.
+        </p>
+
+    </div>
+</div>
+    </section>
+
+    <!-- Floating Back Button -->
+    <div class="back-switch visible">
+        <a class="back-btn-floating" href="index.html">
+            <i class="fas fa-arrow-left"></i>
+            <span class="back-label">Go Back</span>
+        </a>
+    </div>
+
+    <footer>
+        <p> Blink. All rights reserved. | Made with <i class="fas fa-heart" style="color: var(--neon-pink);"></i> for Students</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+        </div>
+    </footer>
+
+    <!--<script src="js/main.js"></script> -->
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+    <script>
+        // Firebase Config
+        const firebaseConfig = {
+            apiKey: "AIzaSyASiPGug3RMGCKQI1gvKU-2yGGeCwoM6g8",
+            authDomain: "blink-admin-3c195.firebaseapp.com",
+            projectId: "blink-admin-3c195",
+            storageBucket: "blink-admin-3c195.firebasestorage.app",
+            messagingSenderId: "722035572115",
+            appId: "1:722035572115:web:823cb71f68d3d607137c66"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        /* =========================================================
+           STUDY ESSENTIALS  —  unified engine
+           Features:
+             1) AJAX search with image + name recommendations
+             2) Working category filters (robust matching)
+             3) IP / country based selection (e.g. picks for USA)
+             4) Featured product via ?product=<name or id> (shown first)
+        ========================================================= */
+        (function () {
+            'use strict';
+
+            /* ---------- shared state ---------- */
+            var seAllProducts = [];
+            var seCurrentCategory = 'all';
+            var visitorCountry = '';        // ISO code e.g. "US", "IN"
+            var visitorCountryName = '';    // e.g. "United States"
+            var visitorCurrency = 'INR';    // default until detected
+            var usdRates = null;
+            var sugActiveIndex = -1;        // keyboard nav in suggestions
+
+            var params = new URLSearchParams(location.search);
+            // Featured product param — can be a Firestore doc id OR a product name.
+            var seFeaturedParam = (params.get('product') || '').trim().toLowerCase();
+
+            /* ---------- category matching (robust) ---------- */
+            // Map many possible stored spellings to our 3 canonical pills.
+            var CATEGORY_ALIASES = {
+                books: ['book', 'books', 'textbook', 'textbooks', 'guide', 'guides', 'notes', 'novel'],
+                calculators: ['calculator', 'calculators', 'calc', 'scientific calculator'],
+                stationery: ['stationery', 'stationary', 'stationaries', 'stationarys', 'pen', 'pens',
+                             'pencil', 'pencils', 'notebook', 'notebooks', 'highlighter', 'highlighters',
+                             'marker', 'markers', 'geometry', 'eraser', 'supplies']
+            };
+
+            function canonicalCategory(raw) {
+                var c = (raw || '').toString().trim().toLowerCase();
+                if (!c) return '';
+                for (var key in CATEGORY_ALIASES) {
+                    var list = CATEGORY_ALIASES[key];
+                    for (var i = 0; i < list.length; i++) {
+                        if (c === list[i] || c.indexOf(list[i]) !== -1) return key;
+                    }
+                }
+                return c; // unknown -> keep as-is
+            }
+
+            function matchesCategory(p, cat) {
+                if (cat === 'all') return true;
+                // Match against stored category first, then fall back to name/desc keywords.
+                if (canonicalCategory(p.category) === cat) return true;
+                var hay = ((p.name || '') + ' ' + (p.description || '')).toLowerCase();
+                var list = CATEGORY_ALIASES[cat] || [cat];
+                for (var i = 0; i < list.length; i++) {
+                    if (hay.indexOf(list[i]) !== -1) return true;
+                }
+                return false;
+            }
+
+            /* ---------- country / currency helpers ---------- */
+            var COUNTRY_MAP = {
+                'US': 'USD', 'CA': 'USD', 'AU': 'USD',
+                'IN': 'INR',
+                'GB': 'GBP',
+                'DE': 'EUR', 'FR': 'EUR', 'IT': 'EUR', 'ES': 'EUR', 'NL': 'EUR',
+                'BE': 'EUR', 'AT': 'EUR', 'PT': 'EUR', 'IE': 'EUR', 'FI': 'EUR',
+                'JP': 'JPY'
+            };
+            var SYMBOLS = { 'USD': '$', 'INR': '₹', 'GBP': '£', 'EUR': '€', 'JPY': '¥' };
+
+            function detectCountry() {
+                return fetch('https://ipapi.co/json/')
+                    .then(function (res) { return res.json(); })
+                    .then(function (data) {
+                        visitorCountry = (data.country_code || '').toUpperCase();
+                        visitorCountryName = data.country_name || '';
+                        visitorCurrency = COUNTRY_MAP[visitorCountry] || 'USD';
+                    })
+                    .catch(function () {
+                        visitorCountry = '';
+                        visitorCurrency = 'USD';
+                    });
+            }
+
+            function fetchRates() {
+                return fetch('https://api.exchangerate-api.com/v4/latest/USD')
+                    .then(function (res) { return res.json(); })
+                    .then(function (data) { usdRates = data.rates; })
+                    .catch(function () {
+                        usdRates = { 'INR': 83.5, 'GBP': 0.79, 'EUR': 0.92, 'JPY': 150, 'USD': 1 };
+                    });
+            }
+
+            function convertPrice(amount, fromCurrency) {
+                var val = parseFloat(amount) || 0;
+                if (!usdRates || fromCurrency === visitorCurrency) return val;
+                var fromToUsd = usdRates[fromCurrency];
+                var usdToTarget = usdRates[visitorCurrency];
+                if (fromToUsd && usdToTarget) return val * (usdToTarget / fromToUsd);
+                return val;
+            }
+
+            function formatPrice(amount, fromCurrency) {
+                var converted = convertPrice(amount, fromCurrency || 'INR');
+                var symbol = SYMBOLS[visitorCurrency] || '$';
+                return symbol + converted.toFixed(2);
+            }
+
+            function convertAllPrices() {
+                document.querySelectorAll('.se-price').forEach(function (el) {
+                    var amount = el.getAttribute('data-price');
+                    var currency = el.getAttribute('data-currency') || 'INR';
+                    if (amount) el.textContent = formatPrice(amount, currency);
+                });
+            }
+
+            /* ---------- IP based selection ---------- */
+            // A product is "for this country" if any of its region fields include the
+            // visitor's ISO code (or "ALL"/"GLOBAL"). Products with no region info are neutral.
+            function productCountries(p) {
+                var out = [];
+                function push(v) {
+                    if (!v) return;
+                    if (Array.isArray(v)) { v.forEach(push); return; }
+                    String(v).split(/[,\s|]+/).forEach(function (x) {
+                        x = x.trim().toUpperCase();
+                        if (x) out.push(x);
+                    });
+                }
+                push(p.countries);
+                push(p.country);
+                push(p.region);
+                push(p.regions);
+                return out;
+            }
+
+            function productMatchesCountry(p, iso) {
+                if (!iso) return false;
+                var list = productCountries(p);
+                if (!list.length) return false;
+                return list.indexOf(iso.toUpperCase()) !== -1 ||
+                       list.indexOf('ALL') !== -1 ||
+                       list.indexOf('GLOBAL') !== -1;
+            }
+
+            function isFeatured(p) {
+                if (!seFeaturedParam) return false;
+                return (p.id || '').toLowerCase() === seFeaturedParam ||
+                       (p.name || '').trim().toLowerCase() === seFeaturedParam;
+            }
+
+            // Order used for the default (unfiltered) view:
+            //   featured product  ->  country-selected picks  ->  everything else
+            function applyPriorityOrder(products) {
+                var featured = [], regional = [], rest = [];
+                products.forEach(function (p) {
+                    if (isFeatured(p)) featured.push(p);
+                    else if (productMatchesCountry(p, visitorCountry)) regional.push(p);
+                    else rest.push(p);
+                });
+                return featured.concat(regional, rest);
+            }
+
+            function updateRegionNote() {
+                var note = document.getElementById('se-region-note');
+                if (!note) return;
+                var hasRegional = seAllProducts.some(function (p) {
+                    return productMatchesCountry(p, visitorCountry);
+                });
+                if (visitorCountry && hasRegional) {
+                    var place = visitorCountryName || visitorCountry;
+                    note.innerHTML = '<i class="fas fa-location-dot"></i> Showing study picks selected for <strong>' +
+                        place + '</strong>';
+                    note.classList.add('show');
+                } else {
+                    note.classList.remove('show');
+                }
+            }
+
+            /* ---------- grid rendering ---------- */
+            function renderSEProducts(products) {
+                var grid = document.getElementById('se-grid');
+                if (!grid) return;
+                grid.innerHTML = '';
+
+                if (!products.length) {
+                    grid.innerHTML = '<div class="se-no-results"><i class="fas fa-search"></i><p>No product found.</p></div>';
+                    return;
+                }
+
+                products.forEach(function (p) {
+                    var card = document.createElement('div');
+                    card.className = 'se-card';
+                    card.setAttribute('data-id', p.id || '');
+                    card.style.cursor = 'pointer';
+                    card.onclick = function () { if (p.amazon) window.open(p.amazon, '_blank'); };
+
+                    if (isFeatured(p)) {
+                        card.style.position = 'relative';
+                        card.style.border = '2px solid #2563eb';
+                        card.style.boxShadow = '0 0 20px rgba(37,99,235,0.3)';
+                        var tag = document.createElement('span');
+                        tag.className = 'featured-tag';
+                        tag.style.cssText = 'position:absolute;top:8px;left:8px;background:#2563eb;color:white;font-size:0.65rem;font-weight:700;padding:3px 10px;border-radius:12px;z-index:10;pointer-events:none;';
+                        tag.textContent = '📌 Featured';
+                        card.appendChild(tag);
+                    }
+
+                    var imgBox = document.createElement('div');
+                    imgBox.className = 'se-img-box';
+                    if (p.image) {
+                        var img = document.createElement('img');
+                        img.src = p.image;
+                        img.alt = p.name;
+                        img.loading = 'lazy';
+                        img.onerror = function () {
+                            imgBox.innerHTML = '<i class="fas fa-book se-img-placeholder"></i>';
+                        };
+                        imgBox.appendChild(img);
+                    } else {
+                        imgBox.innerHTML = '<i class="fas fa-book se-img-placeholder" style="font-size:2.5rem;"></i>';
+                    }
+
+                    var info = document.createElement('div');
+                    info.className = 'se-info';
+
+                    var priceHtml = '';
+                    if (p.price) {
+                        priceHtml = '<div class="se-price" data-price="' + p.price + '" data-currency="' +
+                            (p.currency || 'INR') + '">₹' + p.price + '</div>';
+                    }
+
+                    var ratingHtml = '';
+                    if (p.rating) {
+                        var stars = '';
+                        var full = Math.floor(p.rating);
+                        var half = (p.rating % 1) >= 0.5;
+                        for (var i = 0; i < full; i++) stars += '<i class="fas fa-star"></i>';
+                        if (half) stars += '<i class="fas fa-star-half-alt"></i>';
+                        for (var j = full + (half ? 1 : 0); j < 5; j++) stars += '<i class="far fa-star"></i>';
+                        ratingHtml = '<div class="se-rating">' + stars + ' <span>' + p.rating + '</span></div>';
+                    }
+
+                    info.innerHTML =
+                        '<div class="se-name">' + escapeHtml(p.name) + '</div>' +
+                        priceHtml +
+                        ratingHtml +
+                        '<div class="se-desc">' + escapeHtml(p.description) + '</div>' +
+                        '<div class="se-buy-btn"><i class="fab fa-amazon"></i> Buy</div>';
+
+                    card.appendChild(imgBox);
+                    card.appendChild(info);
+                    grid.appendChild(card);
+                });
+
+                convertAllPrices();
+            }
+
+            /* ---------- filtering (category + text) ---------- */
+            function currentFilteredList(term) {
+                var filtered = seAllProducts.filter(function (p) {
+                    return matchesCategory(p, seCurrentCategory);
+                });
+                if (term) {
+                    filtered = filtered.filter(function (p) {
+                        return (p.name || '').toLowerCase().indexOf(term) !== -1 ||
+                               (p.description || '').toLowerCase().indexOf(term) !== -1;
+                    });
+                }
+                return applyPriorityOrder(filtered);
+            }
+
+            function filterSEProducts(term) {
+                renderSEProducts(currentFilteredList(term));
+            }
+
+            /* ---------- AJAX search recommendations dropdown ---------- */
+            function highlight(name, term) {
+                var safe = escapeHtml(name);
+                if (!term) return safe;
+                var idx = safe.toLowerCase().indexOf(term.toLowerCase());
+                if (idx === -1) return safe;
+                return safe.substring(0, idx) + '<mark>' +
+                    safe.substring(idx, idx + term.length) + '</mark>' +
+                    safe.substring(idx + term.length);
+            }
+
+            function buildSuggestions(term) {
+                // Search within the current category scope for relevant results.
+                var scope = seAllProducts.filter(function (p) {
+                    return matchesCategory(p, seCurrentCategory);
+                });
+                var matches = scope.filter(function (p) {
+                    return (p.name || '').toLowerCase().indexOf(term) !== -1 ||
+                           (p.description || '').toLowerCase().indexOf(term) !== -1;
+                });
+                // Name matches are more relevant than description-only matches.
+                matches.sort(function (a, b) {
+                    var an = (a.name || '').toLowerCase().indexOf(term) !== -1 ? 0 : 1;
+                    var bn = (b.name || '').toLowerCase().indexOf(term) !== -1 ? 0 : 1;
+                    return an - bn;
+                });
+                return matches.slice(0, 6);
+            }
+
+            function showSuggestions(term) {
+                var box = document.getElementById('se-suggestions');
+                var input = document.getElementById('se-search');
+                if (!box) return;
+                sugActiveIndex = -1;
+
+                if (!term) { hideSuggestions(); return; }
+
+                var list = buildSuggestions(term);
+                box.innerHTML = '';
+
+                if (!list.length) {
+                    box.innerHTML = '<div class="se-sug-empty">No matching products</div>';
+                    box.classList.add('show');
+                    if (input) input.setAttribute('aria-expanded', 'true');
+                    return;
+                }
+
+                list.forEach(function (p, i) {
+                    var row = document.createElement('div');
+                    row.className = 'se-suggestion';
+                    row.setAttribute('role', 'option');
+                    row.setAttribute('data-index', i);
+
+                    var thumb;
+                    if (p.image) {
+                        thumb = '<img src="' + p.image + '" alt="' + escapeHtml(p.name) +
+                            '" loading="lazy" onerror="this.outerHTML=\'<div class=&quot;se-sug-ph&quot;><i class=&quot;fas fa-book&quot;></i></div>\'">';
+                    } else {
+                        thumb = '<div class="se-sug-ph"><i class="fas fa-book"></i></div>';
+                    }
+
+                    var cat = canonicalCategory(p.category);
+                    var sub = '<div class="se-sug-sub">';
+                    if (p.price) sub += '<span class="se-sug-price">' + formatPrice(p.price, p.currency || 'INR') + '</span>';
+                    if (cat) sub += '<span class="se-sug-cat">' + cat + '</span>';
+                    sub += '</div>';
+
+                    row.innerHTML = thumb +
+                        '<div class="se-sug-info">' +
+                            '<div class="se-sug-name">' + highlight(p.name, term) + '</div>' +
+                            sub +
+                        '</div>';
+
+                    row.addEventListener('click', function () { chooseSuggestion(p); });
+                    box.appendChild(row);
+                });
+
+                box.classList.add('show');
+                if (input) input.setAttribute('aria-expanded', 'true');
+            }
+
+            function hideSuggestions() {
+                var box = document.getElementById('se-suggestions');
+                var input = document.getElementById('se-search');
+                if (box) { box.classList.remove('show'); box.innerHTML = ''; }
+                if (input) input.setAttribute('aria-expanded', 'false');
+                sugActiveIndex = -1;
+            }
+
+            function chooseSuggestion(p) {
+                var input = document.getElementById('se-search');
+                if (input) input.value = p.name || '';
+                hideSuggestions();
+                // Filter the grid down to the picked product and scroll to it.
+                filterSEProducts((p.name || '').toLowerCase());
+                var grid = document.getElementById('se-grid');
+                if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+
+            function moveSuggestion(dir) {
+                var box = document.getElementById('se-suggestions');
+                if (!box || !box.classList.contains('show')) return;
+                var rows = box.querySelectorAll('.se-suggestion');
+                if (!rows.length) return;
+                sugActiveIndex += dir;
+                if (sugActiveIndex < 0) sugActiveIndex = rows.length - 1;
+                if (sugActiveIndex >= rows.length) sugActiveIndex = 0;
+                rows.forEach(function (r) { r.classList.remove('active'); });
+                var active = rows[sugActiveIndex];
+                active.classList.add('active');
+                active.scrollIntoView({ block: 'nearest' });
+            }
+
+            /* ---------- misc ---------- */
+            function escapeHtml(str) {
+                return String(str == null ? '' : str)
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;');
+            }
+
+            /* ---------- init ---------- */
+            function wireUpUI() {
+                var searchInput = document.getElementById('se-search');
+                var box = document.getElementById('se-suggestions');
+
+                if (searchInput) {
+                    searchInput.addEventListener('input', function (e) {
+                        var term = e.target.value.trim().toLowerCase();
+                        showSuggestions(term);
+                        filterSEProducts(term);
+                    });
+
+                    searchInput.addEventListener('keydown', function (e) {
+                        if (e.key === 'ArrowDown') { e.preventDefault(); moveSuggestion(1); }
+                        else if (e.key === 'ArrowUp') { e.preventDefault(); moveSuggestion(-1); }
+                        else if (e.key === 'Enter') {
+                            var rows = box ? box.querySelectorAll('.se-suggestion') : [];
+                            if (sugActiveIndex >= 0 && rows[sugActiveIndex]) {
+                                e.preventDefault();
+                                rows[sugActiveIndex].click();
+                            } else {
+                                hideSuggestions();
+                            }
+                        } else if (e.key === 'Escape') {
+                            hideSuggestions();
+                        }
+                    });
+
+                    searchInput.addEventListener('focus', function (e) {
+                        var term = e.target.value.trim().toLowerCase();
+                        if (term) showSuggestions(term);
+                    });
+                }
+
+                // Close dropdown when clicking outside.
+                document.addEventListener('click', function (e) {
+                    if (!e.target.closest('.se-search-wrap')) hideSuggestions();
+                });
+
+                // Category pills
+                document.querySelectorAll('.se-pill').forEach(function (pill) {
+                    pill.addEventListener('click', function () {
+                        document.querySelectorAll('.se-pill').forEach(function (p) { p.classList.remove('active'); });
+                        pill.classList.add('active');
+                        seCurrentCategory = pill.getAttribute('data-cat');
+                        var term = searchInput ? searchInput.value.trim().toLowerCase() : '';
+                        hideSuggestions();
+                        filterSEProducts(term);
+                    });
+                });
+            }
+
+            function loadProducts() {
+                var grid = document.getElementById('se-grid');
+                if (!grid) return;
+
+                db.collection('products').get()
+                    .then(function (snapshot) {
+                        console.log('Products fetched:', snapshot.size);
+                        seAllProducts = [];
+                        snapshot.forEach(function (doc) {
+                            var data = doc.data();
+                            seAllProducts.push({
+                                id: doc.id,
+                                name: data.name || '',
+                                description: data.description || data.shortDescription || '',
+                                image: data.imageUrl || data.image || '',
+                                amazon: data.amazon || data.amazonLink || data.affiliateLink || '',
+                                category: data.category || '',
+                                price: data.price || '',
+                                currency: data.currency || 'INR',
+                                rating: data.rating || '',
+                                // region / IP targeting fields (any of these may be present)
+                                countries: data.countries || '',
+                                country: data.country || '',
+                                region: data.region || '',
+                                regions: data.regions || ''
+                            });
+                        });
+                        // Shuffle once so the base order is varied, then apply priority order.
+                        seAllProducts.sort(function () { return Math.random() - 0.5; });
+
+                        updateRegionNote();
+                        filterSEProducts('');
+                    })
+                    .catch(function (err) {
+                        console.error('Firestore error code:', err.code);
+                        console.error('Firestore error message:', err.message);
+                        grid.innerHTML = '<div class="se-no-results">' + err.message + '</div>';
+                    });
+            }
+
+            function start() {
+                wireUpUI();
+                // Detect country + rates first so IP-based ordering and prices are ready,
+                // then load and render products. Product loading never waits forever —
+                // detection failures fall back gracefully.
+                Promise.all([detectCountry(), fetchRates()]).then(loadProducts, loadProducts);
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', start);
+            } else {
+                start();
+            }
+        })();
+    </script>
+</body>
+</html>
